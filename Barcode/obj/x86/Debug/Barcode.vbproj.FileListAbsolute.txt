@@ -1,0 +1,299 @@
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\bin\Debug\Guna.UI2.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\Barcode\Barcode V1.2\Barcode\bin\Debug\Guna.UI.dll
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Barcode V1.2\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Barcode V1.5\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System - Copy\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V3\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Mini Grocery Inventory System V4\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V5.2\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V6\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V7\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine-SPP\Desktop\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\bin\Debug\Guna.UI.dll
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\bin\Debug\Guna.UI2.dll
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmAdditems.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine-SPP\Desktop\3rd Year\Inventory System\Inventory System V8\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\bin\Debug\Barcode.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\bin\Debug\Barcode.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\bin\Debug\Barcode.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmUser.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PREFINAL\Inventory System V8\Barcode\obj\x86\Debug\Barcode.FrmSales.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.FrmReports.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.FrmSales.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.FrmUser.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\Inventory System V0.1.0\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\Guna.UI.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\Guna.UI2.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\zxing.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.FrmReports.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.FrmSales.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.FrmUser.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.2.0\Barcode\bin\Debug\AForge.Video.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\AForge.Video.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\Guna.UI.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\Guna.UI2.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\bin\Debug\zxing.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.FrmReports.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.FrmSales.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.FrmUser.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.0\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\bin\Debug\Barcode.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\bin\Debug\Barcode.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\bin\Debug\Barcode.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\bin\Debug\Barcode.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.Form1.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.FrmDashboard.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.FrmReports.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.FrmSales.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.FrmUpdateItem.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.FrmUser.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.FrmViewBarcode.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.LoginForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.SplashScreen.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\3RD YR PROJECTS\1st-sem\IPT\SALES AND INVENTORY SYSTEM\Inventory System V0.3.1\Barcode\obj\x86\Debug\Barcode.vbproj.GenerateResource.Cache
